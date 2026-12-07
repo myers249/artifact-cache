@@ -225,4 +225,3 @@ kubectl rollout status deployment/artifact-cache
 This project focuses on exploring the fundamentals of content-addressable storage, containerization, and Kubernetes.
 
 The current deployment uses a single application replica. It does not implement distributed cache coordination, eviction policies, authentication, or multi-node storage.
-
